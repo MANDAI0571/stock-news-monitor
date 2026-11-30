@@ -57,11 +57,11 @@
 | 2026-11-13 | current_combined_v1 | 3405 クラレ | CLOSED | 1913.00円 | STOP_LOSS 2026-11-20 | -7.7229% |
 | 2026-11-13 | pullback_only_v1 | 2154 オープンアップグループ | OPEN | 2027.00円 | -  | -% |
 | 2026-11-13 | pullback_only_v1 | 3405 クラレ | CLOSED | 1913.00円 | STOP_LOSS 2026-11-20 | -7.7229% |
-| 2026-11-17 | balanced_2p_1m_v1 | 2181 パーソルホールディングス | OPEN | 292.60円 | -  | -% |
+| 2026-11-17 | balanced_2p_1m_v1 | 2181 パーソルホールディングス | PENDING_EXIT | 292.60円 | STOP_LOSS 2026-11-30 | -% |
 | 2026-11-17 | balanced_2p_1m_v1 | 4044 セントラル硝子 | CLOSED | 4575.00円 | STOP_LOSS 2026-11-24 | -5.4366% |
-| 2026-11-17 | current_combined_v1 | 2181 パーソルホールディングス | OPEN | 292.60円 | -  | -% |
+| 2026-11-17 | current_combined_v1 | 2181 パーソルホールディングス | PENDING_EXIT | 292.60円 | STOP_LOSS 2026-11-30 | -% |
 | 2026-11-17 | current_combined_v1 | 4044 セントラル硝子 | CLOSED | 4575.00円 | STOP_LOSS 2026-11-24 | -5.4366% |
-| 2026-11-17 | pullback_only_v1 | 2181 パーソルホールディングス | OPEN | 292.60円 | -  | -% |
+| 2026-11-17 | pullback_only_v1 | 2181 パーソルホールディングス | PENDING_EXIT | 292.60円 | STOP_LOSS 2026-11-30 | -% |
 | 2026-11-17 | pullback_only_v1 | 4044 セントラル硝子 | CLOSED | 4575.00円 | STOP_LOSS 2026-11-24 | -5.4366% |
 | 2026-11-18 | balanced_2p_1m_v1 | 3107 ダイワボウホールディングス | OPEN | 3678.00円 | -  | -% |
 | 2026-11-18 | current_combined_v1 | 3107 ダイワボウホールディングス | OPEN | 3678.00円 | -  | -% |
@@ -74,9 +74,9 @@
 | 2026-11-19 | pullback_only_v1 | 2124 ジェイエイシーリクルートメント | OPEN | 1137.00円 | -  | -% |
 | 2026-11-19 | pullback_only_v1 | 7181 かんぽ生命保険 | SKIPPED_ENTRY_GAP | 1725.50円 | -  | -% |
 | 2026-11-19 | pullback_only_v1 | 8022 美津濃 | SKIPPED_ENTRY_GAP | 4180.00円 | -  | -% |
-| 2026-11-20 | balanced_2p_1m_v1 | 9041 近鉄グループホールディングス | OPEN | 3638.00円 | -  | -% |
-| 2026-11-20 | current_combined_v1 | 9041 近鉄グループホールディングス | OPEN | 3638.00円 | -  | -% |
-| 2026-11-20 | pullback_only_v1 | 9041 近鉄グループホールディングス | OPEN | 3638.00円 | -  | -% |
+| 2026-11-20 | balanced_2p_1m_v1 | 9041 近鉄グループホールディングス | PENDING_EXIT | 3638.00円 | STOP_LOSS 2026-11-30 | -% |
+| 2026-11-20 | current_combined_v1 | 9041 近鉄グループホールディングス | PENDING_EXIT | 3638.00円 | STOP_LOSS 2026-11-30 | -% |
+| 2026-11-20 | pullback_only_v1 | 9041 近鉄グループホールディングス | PENDING_EXIT | 3638.00円 | STOP_LOSS 2026-11-30 | -% |
 | 2026-11-25 | balanced_2p_1m_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
 | 2026-11-25 | current_combined_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
 | 2026-11-25 | pullback_only_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
