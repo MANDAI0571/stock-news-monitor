@@ -67,9 +67,9 @@
 | 2026-11-25 | balanced_2p_1m_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
 | 2026-11-25 | current_combined_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
 | 2026-11-25 | pullback_only_v1 | 8022 美津濃 | OPEN | 4360.00円 | -  | -% |
-| 2026-11-30 | balanced_2p_1m_v1 | 2809 キユーピー | OPEN | 4722.00円 | -  | -% |
-| 2026-11-30 | current_combined_v1 | 2809 キユーピー | OPEN | 4722.00円 | -  | -% |
-| 2026-11-30 | pullback_only_v1 | 2809 キユーピー | OPEN | 4722.00円 | -  | -% |
+| 2026-11-30 | balanced_2p_1m_v1 | 2809 キユーピー | ENTRY_PENDING | 4722.00円 | -  | -% |
+| 2026-11-30 | current_combined_v1 | 2809 キユーピー | ENTRY_PENDING | 4722.00円 | -  | -% |
+| 2026-11-30 | pullback_only_v1 | 2809 キユーピー | ENTRY_PENDING | 4722.00円 | -  | -% |
 | 2026-12-01 | balanced_2p_1m_v1 | 4661 オリエンタルランド | DECLARED | -円 | -  | -% |
 | 2026-12-01 | balanced_2p_1m_v1 | 8601 大和証券グループ本社 | DECLARED | -円 | -  | -% |
 | 2026-12-01 | balanced_2p_1m_v1 | 8766 東京海上ホールディングス | DECLARED | -円 | -  | -% |
