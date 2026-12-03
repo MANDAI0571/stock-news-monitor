@@ -32,4 +32,5 @@
 2026-11-18,2026-11-19,BUY,COST,Costco,6,52週新高値まで2.41% ／ 売買代金 $2.6B ／ 出来高比 1.00倍 ／ Consumer Staples（売買代金の大きい順に採用）,FILLED
 2026-11-30,2026-12-01,SELL,AAPL,Apple Inc.,18,タイムアウト 10営業日（10営業日）,FILLED
 2026-12-01,2026-12-02,BUY,AAPL,Apple Inc.,18,52週新高値まで2.84% ／ 売買代金 $16.6B ／ 出来高比 0.81倍 ／ Information Technology（売買代金の大きい順に採用）,FILLED
-2026-12-02,2026-12-03,SELL,LLY,Lilly (Eli),4,タイムアウト 10営業日（10営業日）,PENDING
+2026-12-02,2026-12-03,SELL,LLY,Lilly (Eli),4,タイムアウト 10営業日（10営業日）,FILLED
+2026-12-03,2026-12-04,BUY,PANW,Palo Alto Networks,14,52週新高値に到達 ／ 売買代金 $3.3B ／ 出来高比 1.11倍 ／ Information Technology（売買代金の大きい順に採用）,PENDING
