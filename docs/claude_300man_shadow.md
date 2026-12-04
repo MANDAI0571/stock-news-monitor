@@ -57,8 +57,8 @@
 | intraday_5_tp12_t15 | 9505 北陸電力 | 1068.50円 | CLOSED | STOP_LOSS_INTRADAY 2026-11-06 | -5.3% | 2.4801% | -6.1769% |
 | intraday_trail_6_3_t15 | 9505 北陸電力 | 1068.50円 | CLOSED | STOP_LOSS_INTRADAY 2026-11-06 | -5.3% | 2.4801% | -6.1769% |
 | active_close_5_tp12_t10 | 4661 オリエンタルランド | 3812.00円 | CLOSED | TIMEOUT 2026-12-04 | -3.2381% | 4.7219% | -4.617% |
-| close_trail_6_3_t15 | 4661 オリエンタルランド | 3812.00円 | UNAVAILABLE | -  | -% | -% | -% |
-| current_close_5_tp12_t15 | 4661 オリエンタルランド | 3812.00円 | UNAVAILABLE | -  | -% | -% | -% |
+| close_trail_6_3_t15 | 4661 オリエンタルランド | 3812.00円 | OPEN | -  | -% | 4.7219% | -5.1417% |
+| current_close_5_tp12_t15 | 4661 オリエンタルランド | 3812.00円 | OPEN | -  | -% | 4.7219% | -5.1417% |
 | intraday_5_tp12_t15 | 4661 オリエンタルランド | 3812.00円 | CLOSED | STOP_LOSS_INTRADAY 2026-12-04 | -5.3% | 4.7219% | -5.1417% |
 | intraday_trail_6_3_t15 | 4661 オリエンタルランド | 3812.00円 | CLOSED | STOP_LOSS_INTRADAY 2026-12-04 | -5.3% | 4.7219% | -5.1417% |
 | active_close_5_tp12_t10 | 3402 東レ | 1467.50円 | OPEN | -  | -% | 4.2249% | -0.8518% |
