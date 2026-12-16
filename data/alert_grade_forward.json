@@ -1,7 +1,7 @@
 {
  "since": "2026-10-13",
- "updated": "2026-12-16 12:50",
- "recorded": 4447,
+ "updated": "2026-12-17 04:03",
+ "recorded": 4460,
  "no_data": 0,
  "grades": {
   "SS": {
@@ -27,14 +27,14 @@
   },
   "B": {
    "done": 1363,
-   "pending": 438,
+   "pending": 443,
    "pf": 0.71,
    "win": 0.357,
    "avg_pct": -1.1
   },
   "C": {
    "done": 437,
-   "pending": 139,
+   "pending": 147,
    "pf": 0.45,
    "win": 0.272,
    "avg_pct": -2.36
