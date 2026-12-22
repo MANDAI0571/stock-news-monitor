@@ -1,43 +1,43 @@
 {
  "since": "2026-10-13",
- "updated": "2026-12-22 03:03",
- "recorded": 4851,
+ "updated": "2026-12-23 01:05",
+ "recorded": 5015,
  "no_data": 0,
  "grades": {
   "SS": {
-   "done": 327,
-   "pending": 126,
-   "pf": 0.89,
-   "win": 0.419,
-   "avg_pct": -0.38
+   "done": 336,
+   "pending": 123,
+   "pf": 0.88,
+   "win": 0.417,
+   "avg_pct": -0.4
   },
   "S": {
-   "done": 501,
-   "pending": 173,
-   "pf": 0.69,
-   "win": 0.349,
-   "avg_pct": -1.06
+   "done": 518,
+   "pending": 175,
+   "pf": 0.72,
+   "win": 0.359,
+   "avg_pct": -0.95
   },
   "A": {
-   "done": 781,
-   "pending": 319,
-   "pf": 0.79,
-   "win": 0.38,
-   "avg_pct": -0.73
+   "done": 796,
+   "pending": 328,
+   "pf": 0.82,
+   "win": 0.384,
+   "avg_pct": -0.62
   },
   "B": {
-   "done": 1476,
-   "pending": 450,
-   "pf": 0.7,
+   "done": 1493,
+   "pending": 498,
+   "pf": 0.71,
    "win": 0.349,
-   "avg_pct": -1.1
+   "avg_pct": -1.08
   },
   "C": {
-   "done": 467,
-   "pending": 231,
-   "pf": 0.46,
-   "win": 0.272,
-   "avg_pct": -2.25
+   "done": 476,
+   "pending": 272,
+   "pf": 0.48,
+   "win": 0.279,
+   "avg_pct": -2.14
   }
  }
 }
