@@ -40,4 +40,5 @@
 2026-12-16,2026-12-17,SELL,COST,Costco,6,損切 -7%（-7.3%）,FILLED
 2026-12-17,2026-12-18,BUY,TMO,Thermo Fisher Scientific,9,52週新高値まで2.13% ／ 売買代金 $1.3B ／ 出来高比 1.06倍 ／ Health Care（売買代金の大きい順に採用）,FILLED
 2026-12-17,2026-12-18,BUY,WELL,Welltower,25,52週新高値まで1.49% ／ 売買代金 $744M ／ 出来高比 1.04倍 ／ Real Estate（売買代金の大きい順に採用）,FILLED
-2026-12-18,2026-12-21,SELL,PANW,Palo Alto Networks,14,タイムアウト 10営業日（10営業日）,PENDING
+2026-12-18,2026-12-21,SELL,PANW,Palo Alto Networks,14,タイムアウト 10営業日（10営業日）,FILLED
+2026-12-21,2026-12-22,BUY,PANW,Palo Alto Networks,13,52週新高値まで2.03% ／ 売買代金 $3.8B ／ 出来高比 0.97倍 ／ Information Technology（売買代金の大きい順に採用）,PENDING
